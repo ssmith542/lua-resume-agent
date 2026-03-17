@@ -1,0 +1,12 @@
+agent:
+  agentId: baseAgent_agent_1773680784965_a4ocokczg
+  orgId: 011685bc-9606-43da-86ac-47b5618caa33
+skills:
+  - name: resume-skill
+    skillId: bb7cfb76-64ed-4882-bbd5-52ad3fb688bf
+    version: 1.0.1
+webhooks: []
+jobs: []
+preprocessors: []
+postprocessors: []
+mcpServers: []
